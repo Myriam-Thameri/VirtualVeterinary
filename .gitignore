@@ -1,0 +1,45 @@
+# Python & environnements
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets et variables locales
+.env
+.env.*
+
+# Modèles, caches, bases locales et fichiers lourds
+models/
+weights/
+checkpoints/
+.cache/
+.chroma/
+chroma_db/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+*.mp4
+*.avi
+
+# Frontend
+frontend/node_modules/
+node_modules/
+dist/
+build/
+
+# OS & éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
